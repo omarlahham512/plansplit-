@@ -16,6 +16,16 @@
     },
     {
       "to": [
+        "HTRK-FUID-NEMC"
+      ],
+      "label": "yaser",
+      "version": "1.19.19",
+      "url": "https://github.com/omarlahham512/plansplit-/releases/download/v1.19.19/PlanSplit-Setup-1.19.19.exe",
+      "sha256": "005fa4aaedee9c3dde32c46a733e348fcda125c3939484c7d02e76b7b795ce66",
+      "notes": "yaserrrrrrrrrrrr :))"
+    },
+    {
+      "to": [
         "PCR3-QALQ-CQ3I"
       ],
       "label": "abdalrahman",
