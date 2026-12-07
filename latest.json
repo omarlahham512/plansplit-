@@ -26,6 +26,16 @@
     },
     {
       "to": [
+        "7EOV-UB23-AFHX"
+      ],
+      "label": "obada",
+      "version": "1.19.22",
+      "url": "https://github.com/omarlahham512/plansplit-/releases/download/v1.19.22/PlanSplit-Setup-1.19.22.exe",
+      "sha256": "9035919afd3a4e200faef21fac2b54ba2d782456aef5f01a9935bee351a7429b",
+      "notes": "OBADA"
+    },
+    {
+      "to": [
         "PCR3-QALQ-CQ3I"
       ],
       "label": "abdalrahman",
