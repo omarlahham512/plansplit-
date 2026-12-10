@@ -66,6 +66,10 @@
     "5VB3-TOSZ-5LDI": {
       "name": "hadeel",
       "allowed": true
+    },
+    "RPJE-WLXA-PTU4": {
+      "name": "Osama",
+      "allowed": true
     }
   },
   "tools": {
