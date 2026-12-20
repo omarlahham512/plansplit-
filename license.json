@@ -88,11 +88,11 @@
         },
         "BWF4-LCH3-UEU5": {
           "name": "hussam",
-          "allowed": false
+          "allowed": true
         },
         "KTEM-LHWC-GM34": {
           "name": "ghadeer",
-          "allowed": false
+          "allowed": true
         },
         "34VG-HHKL-JBYX": {
           "name": "emad",
@@ -100,11 +100,11 @@
         },
         "WX2L-SBX6-GQHH": {
           "name": "omar ramadan",
-          "allowed": false
+          "allowed": true
         },
         "TZN2-PPMZ-H5RX": {
           "name": "naser",
-          "allowed": false
+          "allowed": true
         },
         "7EOV-UB23-AFHX": {
           "name": "obada",
@@ -112,15 +112,15 @@
         },
         "SMZL-PRMY-5NNZ": {
           "name": "abedalqader",
-          "allowed": false
+          "allowed": true
         },
         "7ZYL-O5MZ-5GVW": {
           "name": "mohannad",
-          "allowed": false
+          "allowed": true
         },
         "3EWV-NXOI-TRXW": {
           "name": "farah",
-          "allowed": false
+          "allowed": true
         },
         "LRX4-73SZ-2NGO": {
           "name": "ahmad ramadan",
@@ -128,19 +128,19 @@
         },
         "HTRK-FUID-NEMC": {
           "name": "yaser",
-          "allowed": false
+          "allowed": true
         },
         "PCR3-QALQ-CQ3I": {
           "name": "abdalrahman",
-          "allowed": false
+          "allowed": true
         },
         "AW3R-XAZR-5JMT": {
           "name": "mahmoud",
-          "allowed": false
+          "allowed": true
         },
         "5VB3-TOSZ-5LDI": {
           "name": "hadeel",
-          "allowed": false
+          "allowed": true
         }
       },
       "update": {
