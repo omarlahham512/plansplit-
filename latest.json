@@ -46,13 +46,13 @@
     },
     {
       "to": [
-        "34VG-HHKL-JBYX"
+        "RA2B-J5TS-GW3E"
       ],
-      "label": "emad",
+      "label": "KHALED",
       "version": "1.22.2",
       "url": "https://github.com/omarlahham512/plansplit-/releases/download/v1.22.2/PlanSplit-Setup-1.22.2.exe",
       "sha256": "13477649522e71223a1bed1ea39d2ce25e850a9a0c49ead03f8679c2d0103586",
-      "notes": "emad"
+      "notes": "1.22.2"
     }
   ]
 }
